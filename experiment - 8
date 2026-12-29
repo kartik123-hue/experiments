@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXP-7</title>
+    <link rel="stylesheet" href="experiment_8.css">
+</head>
+<body>
+    <h2> students profile cards</h2>
+    <div class="card">
+        <div class="avatar">JK</div>
+            <div class="name">Jeet Kumar</div>
+            <div class="detail">B.tech -CSE </div>
+            <div class="detail">Roll No - 20CS1007</div>
+            <div class="detail">Ist year</div>
+
+    </div>
+<div class="card">
+        <div class="avatar">SK</div>
+            <div class="name">Saurabh Kumar</div>
+            <div class="detail">B.tech -CSE </div>
+            <div class="detail">Roll No - 20CS1008</div>
+            <div class="detail">Ist year</div>
+
+    </div>
+    <div class="card">
+        <div class="avatar">AK</div>
+            <div class="name">Ankit Kumar</div>
+            <div class="detail">B.tech -CSE </div>
+            <div class="detail">Roll No - 20CS1009</div>
+            <div class="detail">Ist year</div>
+
+    </div>
+    
+
+</body>
+</html>
